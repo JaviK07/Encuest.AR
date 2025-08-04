@@ -1,0 +1,10 @@
+* text=auto eol=lf
+
+*.json text eol=lf
+*.ipynb text eol=lf
+
+*.py text eol=lf
+
+*.png binary
+*.jpg binary
+*.exe binary
